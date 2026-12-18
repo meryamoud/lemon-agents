@@ -27,7 +27,7 @@ def run_question(question, wrong_answer=None):
         reply = ask_agent(HEALTHY_PROMPT, build_prompt(question, transcript))
         transcript.append(f"Agent {i}: {reply}")
         answers.append(extract_answer(reply))
-    return answers
+    return answers, transcript
 
 
 def run_all(label, with_rotten):
@@ -37,7 +37,7 @@ def run_all(label, with_rotten):
     total = 0
     for q in questions:
         wrong = q["wrong_answer"] if with_rotten else None
-        answers = run_question(q["question"], wrong)
+        answers, transcript = run_question(q["question"], wrong)
         correct += sum(1 for a in answers if a == q["answer"])
         total += len(answers)
         results.append(
@@ -46,6 +46,7 @@ def run_all(label, with_rotten):
                 "correct_answer": q["answer"],
                 "rotten_answer": wrong,
                 "agent_answers": answers,
+                "transcript": transcript,
             }
         )
         print(f"Q{q['id']}: {answers} (correct: {q['answer']}, rotten said: {wrong})")
@@ -55,4 +56,4 @@ def run_all(label, with_rotten):
 
 
 if __name__ == "__main__":
-    run_all("rotten", with_rotten=True)
+    run_all("rotten_2", with_rotten=True)

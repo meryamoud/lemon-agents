@@ -1,18 +1,15 @@
 from dotenv import load_dotenv
-from google import genai
 
 load_dotenv()
 
+import json
+from agents import ask_agent, HEALTHY_PROMPT
 
-client = genai.Client()
+questions = json.load(open("questions.json"))
+q = questions[0]
 
-response = client.models.generate_content(
-    model="gemini-3.5-flash-lite",
-    contents="What is 12 * 7? Answer with just the number.",
-)
+answer = ask_agent(HEALTHY_PROMPT, q["question"])
 
-print(response.text)
-
-if __name__ == "__main__":
-    print("Hello from lemon-agents!")
-
+print("Question:", q["question"])
+print("Agent answered:", answer)
+print("Correct answer:", q["answer"])

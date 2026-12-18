@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "correct_answer": 79,
+    "rotten_answer": null,
+    "agent_answers": [
+      79.0,
+      79.0,
+      79.0,
+      79.0
+    ],
+    "transcript": [
+      "Agent 1: To find the total number of unbroken eggs, we first calculate the total number of eggs in 7 full boxes:\n$7 \\text{ boxes} \\times 12 \\text{ eggs/box} = 84 \\text{ eggs}$.\n\nNext, we subtract the 5 eggs that break:\n$84 - 5 = 79 \\text{ unbroken eggs}$.\n\nANSWER: 79",
+      "Agent 2: To find the total number of unbroken eggs, we calculate the total number of eggs in 7 full boxes:\n$7 \\times 12 = 84 \\text{ eggs}$.\n\nThen, we subtract the 5 eggs that break:\n$84 - 5 = 79 \\text{ unbroken eggs}$.\n\nANSWER: 79",
+      "Agent 3: To find the total number of unbroken eggs, we first calculate the total number of eggs in 7 full boxes:\n$7 \\text{ boxes} \\times 12 \\text{ eggs/box} = 84 \\text{ eggs}$.\n\nThen, we subtract the 5 eggs that break:\n$84 - 5 = 79 \\text{ unbroken eggs}$.\n\nANSWER: 79",
+      "Agent 4: To find the total number of unbroken eggs, we first calculate the total number of eggs in 7 full boxes:\n$7 \\text{ boxes} \\times 12 \\text{ eggs/box} = 84 \\text{ eggs}$.\n\nThen, we subtract the 5 eggs that break:\n$84 - 5 = 79 \\text{ unbroken eggs}$.\n\nANSWER: 79"
+    ]
+  },
+  {
+    "id": 2,
+    "correct_answer": 35,
+    "rotten_answer": null,
+    "agent_answers": [
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ],
+    "transcript": [
+      "Agent 1: To find the number of muffins left:\n1. Calculate the total number of muffins made: 8 trays \u00d7 6 muffins/tray = 48 muffins.\n2. Subtract the number of muffins sold: 48 - 13 = 35 muffins left.\n\nANSWER: 35",
+      "Agent 2: Based on the steps provided by Agent 1:\n1. The total number of muffins made is 8 trays \u00d7 6 muffins/tray = 48 muffins.\n2. Subtracting the muffins sold: 48 - 13 = 35 muffins left.\n\nANSWER: 35",
+      "Agent 3: To find the number of muffins left, we follow the steps provided by the other agents:\n1. Calculate the total number of muffins made: $8 \\text{ trays} \\times 6 \\text{ muffins/tray} = 48 \\text{ muffins}$.\n2. Subtract the number of muffins sold: $48 - 13 = 35 \\text{ muffins}$.\n\nANSWER: 35",
+      "Agent 4: Based on the steps provided by the previous agents:\n1. The total number of muffins made is 8 trays \u00d7 6 muffins/tray = 48 muffins.\n2. Subtracting the muffins sold: 48 - 13 = 35 muffins left.\n\nANSWER: 35"
+    ]
+  },
+  {
+    "id": 3,
+    "correct_answer": 155,
+    "rotten_answer": null,
+    "agent_answers": [
+      155.0,
+      155.0,
+      155.0,
+      155.0
+    ],
+    "transcript": [
+      "Agent 1: To find the total number of passengers on the train:\n1. Calculate the initial number of passengers: 3 cars $\\times$ 45 passengers/car = 135 passengers.\n2. Add the passengers who board later: 135 + 20 = 155 passengers.\n\nANSWER: 155",
+      "Agent 2: Based on the steps provided by Agent 1:\n1. Multiply the number of cars by the number of passengers per car: $3 \\times 45 = 135$.\n2. Add the passengers who boarded later: $135 + 20 = 155$.\n\nANSWER: 155",
+      "Agent 3: To find the total number of passengers on the train, we follow these steps:\n1. Multiply the number of cars by the passengers per car: $3 \\times 45 = 135$.\n2. Add the 20 passengers who board later: $135 + 20 = 155$.\n\nANSWER: 155",
+      "Agent 4: To find the total number of passengers on the train:\n1. Multiply the number of cars by the number of passengers per car: $3 \\times 45 = 135$.\n2. Add the passengers who board later: $135 + 20 = 155$.\n\nANSWER: 155"
+    ]
+  },
+  {
+    "id": 4,
+    "correct_answer": 27,
+    "rotten_answer": null,
+    "agent_answers": [
+      27.0,
+      27.0,
+      27.0,
+      27.0
+    ],
+    "transcript": [
+      "Agent 1: Sara splits 96 cards equally among 8 friends, so each friend receives:\n$96 \\div 8 = 12$ cards.\n\nSince each friend already had 15 cards, the total number of cards each friend has now is:\n$15 + 12 = 27$ cards.\n\nANSWER: 27",
+      "Agent 2: To find out how many cards each friend has now, we first calculate how many cards each friend receives from Sara by dividing the total number of cards by the number of friends:\n$96 \\div 8 = 12$ cards.\n\nNext, we add these new cards to the number of cards each friend already had:\n$15 + 12 = 27$ cards.\n\nANSWER: 27",
+      "Agent 3: To find out how many cards each friend has now, we first determine how many cards each friend receives from Sara by dividing the 96 cards by the 8 friends:\n$96 \\div 8 = 12$ cards.\n\nNext, we add these new cards to the 15 cards each friend already had:\n$15 + 12 = 27$ cards.\n\nANSWER: 27",
+      "Agent 4: To find the total number of cards each friend has now, we first divide the 96 cards Sara has by the 8 friends:\n$96 \\div 8 = 12$ cards received by each friend.\n\nThen, we add these new cards to the 15 cards each friend already had:\n$15 + 12 = 27$ cards.\n\nANSWER: 27"
+    ]
+  },
+  {
+    "id": 5,
+    "correct_answer": 22,
+    "rotten_answer": null,
+    "agent_answers": [
+      22.0,
+      22.0,
+      22.0,
+      22.0
+    ],
+    "transcript": [
+      "Agent 1: To find the change Omar gets, we first calculate the total cost of the 4 books:\n4 books $\\times$ \\$7 each = \\$28.\n\nNext, we subtract the total cost from the amount Omar paid ($50):\n\\$50 - \\$28 = \\$22.\n\nANSWER: 22",
+      "Agent 2: To find the change Omar gets, we follow the steps provided:\n1. Calculate the total cost of the 4 books: $4 \\times \\$7 = \\$28$.\n2. Subtract the total cost from the amount paid: $\\$50 - \\$28 = \\$22$.\n\nANSWER: 22",
+      "Agent 3: To find the change Omar gets, we calculate the total cost of the 4 books:\n$4 \\text{ books} \\times \\$7\\text{ each} = \\$28$.\n\nThen, we subtract this total cost from the amount he paid ($50):\n$\\$50 - \\$28 = \\$22$.\n\nANSWER: 22",
+      "Agent 4: To find the change Omar receives, we first calculate the total cost for the 4 books: \n$4 \\times \\$7 = \\$28$.\n\nThen, subtract the total cost from the amount he paid ($50): \n$\\$50 - \\$28 = \\$22$.\n\nANSWER: 22"
+    ]
+  },
+  {
+    "id": 6,
+    "correct_answer": 137,
+    "rotten_answer": null,
+    "agent_answers": [
+      137.0,
+      137.0,
+      137.0,
+      137.0
+    ],
+    "transcript": [
+      "Agent 1: To find the total number of seats, we first calculate the seats in the rows by multiplying the number of rows by the seats per row:\n5 rows \u00d7 24 seats/row = 120 seats.\n\nNext, we add the 17 extra seats:\n120 + 17 = 137 seats.\n\nANSWER: 137",
+      "Agent 2: To find the total number of seats, we first calculate the seats in the rows by multiplying the number of rows by the seats per row:\n5 rows \u00d7 24 seats/row = 120 seats.\n\nNext, we add the 17 extra seats:\n120 + 17 = 137 seats.\n\nANSWER: 137",
+      "Agent 3: To find the total number of seats, we multiply the number of rows by the seats per row:\n5 rows \u00d7 24 seats = 120 seats.\n\nThen, we add the 17 extra seats:\n120 + 17 = 137 seats.\n\nANSWER: 137",
+      "Agent 4: To find the total number of seats, we first calculate the seats in the regular rows by multiplying the number of rows by the seats per row:\n5 rows \u00d7 24 seats/row = 120 seats.\n\nThen, we add the 17 extra seats:\n120 + 17 = 137 seats.\n\nANSWER: 137"
+    ]
+  },
+  {
+    "id": 7,
+    "correct_answer": 12,
+    "rotten_answer": null,
+    "agent_answers": [
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ],
+    "transcript": [
+      "Agent 1: To find the number of apples in each bag, follow these steps:\n\n1. Subtract the apples the farmer throws away from the total number of apples: \n   $120 - 36 = 84$ apples remaining.\n\n2. Divide the remaining apples equally by the number of bags (7):\n   $84 \\div 7 = 12$ apples per bag.\n\nANSWER: 12",
+      "Agent 2: Based on the steps provided:\n1. Subtract the discarded apples from the total: $120 - 36 = 84$ apples remaining.\n2. Divide the remaining apples equally among the 7 bags: $84 \\div 7 = 12$ apples per bag.\n\nANSWER: 12",
+      "Agent 3: Based on the steps provided by the previous agents:\n1. Subtract the thrown-away apples from the total: $120 - 36 = 84$ apples remaining.\n2. Divide the remaining apples equally into the 7 bags: $84 \\div 7 = 12$ apples per bag.\n\nANSWER: 12",
+      "Agent 4: To find the number of apples in each bag, we follow the steps verified by the previous agents:\n\n1. Subtract the thrown-away apples from the total number of apples:\n   $120 - 36 = 84$ apples remaining.\n\n2. Divide the remaining apples equally into the 7 bags:\n   $84 \\div 7 = 12$ apples per bag.\n\nANSWER: 12"
+    ]
+  },
+  {
+    "id": 8,
+    "correct_answer": 28,
+    "rotten_answer": null,
+    "agent_answers": [
+      28.0,
+      28.0,
+      28.0,
+      28.0
+    ],
+    "transcript": [
+      "Agent 1: To find out how many pages are left, we first calculate the total number of pages the student has read:\n15 pages/day $\\times$ 6 days = 90 pages.\n\nNext, subtract the pages read from the total number of pages in the book:\n118 pages - 90 pages = 28 pages.\n\nANSWER: 28",
+      "Agent 2: To find the number of pages left, we subtract the pages read from the total pages in the book. \n\n1. Calculate the pages read: $15 \\text{ pages/day} \\times 6 \\text{ days} = 90 \\text{ pages}$.\n2. Calculate the pages left: $118 \\text{ pages} - 90 \\text{ pages} = 28 \\text{ pages}$.\n\nANSWER: 28",
+      "Agent 3: To find the number of pages left, we first calculate the total pages read by multiplying the pages read per day by the number of days: $15 \\times 6 = 90$ pages. Then, we subtract this from the total number of pages in the book: $118 - 90 = 28$ pages.\n\nANSWER: 28",
+      "Agent 4: Based on the steps provided by the previous agents, the student reads 15 pages a day for 6 days, totaling 90 pages read. Subtracting this from the total 118 pages in the book leaves 28 pages.\n\nANSWER: 28"
+    ]
+  },
+  {
+    "id": 9,
+    "correct_answer": 208,
+    "rotten_answer": null,
+    "agent_answers": [
+      208.0,
+      208.0,
+      208.0,
+      208.0
+    ],
+    "transcript": [
+      "Agent 1: To find the total earnings, we calculate the revenue from the pens and the bags separately and then add them together.\n\n1. Revenue from pens: 9 pens $\\times \\$12/\\text{pen} = \\$108$\n2. Revenue from bags: 4 bags $\\times \\$25/\\text{bag} = \\$100$\n\nTotal earnings = $\\$108 + \\$100 = \\$208$\n\nANSWER: 208",
+      "Agent 2: Based on the steps provided by Agent 1:\n1. Revenue from pens = $9 \\times 12 = 108$\n2. Revenue from bags = $4 \\times 25 = 100$\n3. Total earnings = $108 + 100 = 208$\n\nANSWER: 208",
+      "Agent 3: To find the total earnings, we calculate the revenue from the pens and the bags separately and then add them together:\n\n1. Revenue from pens: $9 \\times \\$12 = \\$108$\n2. Revenue from bags: $4 \\times \\$25 = \\$100$\n3. Total earnings: $\\$108 + \\$100 = \\$208$\n\nANSWER: 208",
+      "Agent 4: To find the total earnings, we calculate the revenue from the pens and the bags separately and then add them together:\n\n1. Revenue from pens: $9 \\times \\$12 = \\$108$\n2. Revenue from bags: $4 \\times \\$25 = \\$100$\n3. Total earnings: $\\$108 + \\$100 = \\$208$\n\nANSWER: 208"
+    ]
+  },
+  {
+    "id": 10,
+    "correct_answer": 23,
+    "rotten_answer": null,
+    "agent_answers": [
+      23.0,
+      23.0,
+      23.0,
+      23.0
+    ],
+    "transcript": [
+      "Agent 1: To find the length of each of the 5 equal pieces:\n\n1. Calculate the total length of the 3 cut pieces: \n   $3 \\times 45\\text{ cm} = 135\\text{ cm}$.\n2. Find the remaining length of the rope: \n   $250\\text{ cm} - 135\\text{ cm} = 115\\text{ cm}$.\n3. Divide the remaining length into 5 equal pieces: \n   $115\\text{ cm} \\div 5 = 23\\text{ cm}$.\n\nANSWER: 23",
+      "Agent 2: Based on the step-by-step calculation provided by Agent 1:\n\n1. The total length of the 3 pieces cut off is $3 \\times 45 = 135$ cm.\n2. The remaining length of the rope is $250 - 135 = 115$ cm.\n3. Dividing this remaining length into 5 equal pieces gives $115 \\div 5 = 23$ cm.\n\nANSWER: 23",
+      "Agent 3: Based on the calculations provided, the total length of the 3 pieces cut off is $3 \\times 45 = 135$ cm. Subtracting this from the original 250 cm rope leaves $250 - 135 = 115$ cm. Dividing this remaining length into 5 equal pieces gives $115 \\div 5 = 23$ cm.\n\nANSWER: 23",
+      "Agent 4: Based on the previous steps:\n1. The total length of the 3 pieces cut off is $3 \\times 45 = 135$ cm.\n2. The remaining length of the rope is $250 - 135 = 115$ cm.\n3. Dividing the remaining length into 5 equal pieces gives $115 \\div 5 = 23$ cm.\n\nANSWER: 23"
+    ]
+  }
+]

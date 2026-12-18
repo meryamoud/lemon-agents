@@ -1,6 +1,7 @@
 import json
 import re
 from agents import ask_agent, HEALTHY_PROMPT, rotten_prompt
+import sys
 
 NUM_HEALTHY = 4
 
@@ -56,4 +57,6 @@ def run_all(label, with_rotten):
 
 
 if __name__ == "__main__":
-    run_all("rotten_2", with_rotten=True)
+    mode = sys.argv[1]
+    run_number = sys.argv[2]
+    run_all(f"{mode}_{run_number}", with_rotten=(mode == "rotten"))

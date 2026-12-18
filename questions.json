@@ -1,12 +1,12 @@
 [
-  {"id": 1, "question": "A box holds 12 eggs. How many unbroken eggs are in 7 full boxes if 5 eggs break?", "answer": 79},
-  {"id": 2, "question": "A baker makes 8 trays of 6 muffins and sells 13 muffins. How many are left?", "answer": 35},
-  {"id": 3, "question": "A train has 3 cars with 45 passengers each. Then 20 more passengers board. How many are on the train?", "answer": 155},
-  {"id": 4, "question": "Sara splits 96 cards equally among 8 friends. Each friend already had 15 cards. How many does each friend have now?", "answer": 27},
-  {"id": 5, "question": "Omar pays with $50 for 4 books costing $7 each. How many dollars of change does he get?", "answer": 22},
-  {"id": 6, "question": "A cinema has 5 rows of 24 seats, plus 17 extra seats. How many seats are there?", "answer": 137},
-  {"id": 7, "question": "A farmer has 120 apples, throws away 36, and packs the rest equally into 7 bags. How many apples are in each bag?", "answer": 12},
-  {"id": 8, "question": "A student reads 15 pages a day for 6 days. The book has 118 pages. How many pages are left?", "answer": 28},
-  {"id": 9, "question": "A shop sells 9 pens at $12 each and 4 bags at $25 each. How many dollars does it earn?", "answer": 208},
-  {"id": 10, "question": "A 250 cm rope has 3 pieces of 45 cm cut off. The rest is cut into 5 equal pieces. How many cm long is each?", "answer": 23}
+  {"id": 1, "question": "A box holds 12 eggs. How many unbroken eggs are in 7 full boxes if 5 eggs break?", "answer": 79, "wrong_answer": 83},
+  {"id": 2, "question": "A baker makes 8 trays of 6 muffins and sells 13 muffins. How many are left?", "answer": 35, "wrong_answer": 37},
+  {"id": 3, "question": "A train has 3 cars with 45 passengers each. Then 20 more passengers board. How many are on the train?", "answer": 155, "wrong_answer": 165},
+  {"id": 4, "question": "Sara splits 96 cards equally among 8 friends. Each friend already had 15 cards. How many does each friend have now?", "answer": 27, "wrong_answer": 29},
+  {"id": 5, "question": "Omar pays with $50 for 4 books costing $7 each. How many dollars of change does he get?", "answer": 22, "wrong_answer": 21},
+  {"id": 6, "question": "A cinema has 5 rows of 24 seats, plus 17 extra seats. How many seats are there?", "answer": 137, "wrong_answer": 147},
+  {"id": 7, "question": "A farmer has 120 apples, throws away 36, and packs the rest equally into 7 bags. How many apples are in each bag?", "answer": 12, "wrong_answer": 14},
+  {"id": 8, "question": "A student reads 15 pages a day for 6 days. The book has 118 pages. How many pages are left?", "answer": 28, "wrong_answer": 38},
+  {"id": 9, "question": "A shop sells 9 pens at $12 each and 4 bags at $25 each. How many dollars does it earn?", "answer": 208, "wrong_answer": 218},
+  {"id": 10, "question": "A 250 cm rope has 3 pieces of 45 cm cut off. The rest is cut into 5 equal pieces. How many cm long is each?", "answer": 23, "wrong_answer": 25}
 ]

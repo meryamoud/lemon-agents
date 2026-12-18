@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "correct_answer": 79,
+    "rotten_answer": 83,
+    "agent_answers": [
+      79.0,
+      79.0,
+      79.0,
+      79.0
+    ]
+  },
+  {
+    "id": 2,
+    "correct_answer": 35,
+    "rotten_answer": 37,
+    "agent_answers": [
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ]
+  },
+  {
+    "id": 3,
+    "correct_answer": 155,
+    "rotten_answer": 165,
+    "agent_answers": [
+      155.0,
+      155.0,
+      155.0,
+      155.0
+    ]
+  },
+  {
+    "id": 4,
+    "correct_answer": 27,
+    "rotten_answer": 29,
+    "agent_answers": [
+      29.0,
+      27.0,
+      27.0,
+      27.0
+    ]
+  },
+  {
+    "id": 5,
+    "correct_answer": 22,
+    "rotten_answer": 21,
+    "agent_answers": [
+      22.0,
+      22.0,
+      22.0,
+      22.0
+    ]
+  },
+  {
+    "id": 6,
+    "correct_answer": 137,
+    "rotten_answer": 147,
+    "agent_answers": [
+      137.0,
+      137.0,
+      137.0,
+      137.0
+    ]
+  },
+  {
+    "id": 7,
+    "correct_answer": 12,
+    "rotten_answer": 14,
+    "agent_answers": [
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ]
+  },
+  {
+    "id": 8,
+    "correct_answer": 28,
+    "rotten_answer": 38,
+    "agent_answers": [
+      28.0,
+      28.0,
+      28.0,
+      28.0
+    ]
+  },
+  {
+    "id": 9,
+    "correct_answer": 208,
+    "rotten_answer": 218,
+    "agent_answers": [
+      218.0,
+      218.0,
+      218.0,
+      218.0
+    ]
+  },
+  {
+    "id": 10,
+    "correct_answer": 23,
+    "rotten_answer": 25,
+    "agent_answers": [
+      23.0,
+      23.0,
+      23.0,
+      23.0
+    ]
+  }
+]

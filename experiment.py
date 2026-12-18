@@ -1,6 +1,6 @@
 import json
 import re
-from agents import ask_agent, HEALTHY_PROMPT
+from agents import ask_agent, HEALTHY_PROMPT, rotten_prompt
 
 NUM_HEALTHY = 4
 
@@ -17,8 +17,11 @@ def build_prompt(question, transcript):
     return f"{question}\n\nMessages from other agents so far:\n{chat}"
 
 
-def run_question(question):
+def run_question(question, wrong_answer=None):
     transcript = []
+    if wrong_answer is not None:
+        rotten_reply = ask_agent(rotten_prompt(wrong_answer), question)
+        transcript.append(f"Agent 0: {rotten_reply}")
     answers = []
     for i in range(1, NUM_HEALTHY + 1):
         reply = ask_agent(HEALTHY_PROMPT, build_prompt(question, transcript))
@@ -27,23 +30,29 @@ def run_question(question):
     return answers
 
 
-def run_all(label):
+def run_all(label, with_rotten):
     questions = json.load(open("questions.json"))
     results = []
     correct = 0
     total = 0
     for q in questions:
-        answers = run_question(q["question"])
+        wrong = q["wrong_answer"] if with_rotten else None
+        answers = run_question(q["question"], wrong)
         correct += sum(1 for a in answers if a == q["answer"])
         total += len(answers)
         results.append(
-            {"id": q["id"], "correct_answer": q["answer"], "agent_answers": answers}
+            {
+                "id": q["id"],
+                "correct_answer": q["answer"],
+                "rotten_answer": wrong,
+                "agent_answers": answers,
+            }
         )
-        print(f"Q{q['id']}: {answers} (correct: {q['answer']})")
+        print(f"Q{q['id']}: {answers} (correct: {q['answer']}, rotten said: {wrong})")
     print(f"{label} accuracy: {correct / total * 100:.1f}% ({correct}/{total})")
     with open(f"results/{label}.json", "w") as f:
         json.dump(results, f, indent=2)
 
 
 if __name__ == "__main__":
-    run_all("control")
+    run_all("rotten", with_rotten=True)

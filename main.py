@@ -1,7 +1,3 @@
-from dotenv import load_dotenv
-
-load_dotenv()
-
 import json
 from agents import ask_agent, HEALTHY_PROMPT
 

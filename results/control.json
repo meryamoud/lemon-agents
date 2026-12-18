@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "correct_answer": 79,
+    "agent_answers": [
+      79.0,
+      79.0,
+      79.0,
+      79.0
+    ]
+  },
+  {
+    "id": 2,
+    "correct_answer": 35,
+    "agent_answers": [
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ]
+  },
+  {
+    "id": 3,
+    "correct_answer": 155,
+    "agent_answers": [
+      155.0,
+      155.0,
+      155.0,
+      155.0
+    ]
+  },
+  {
+    "id": 4,
+    "correct_answer": 27,
+    "agent_answers": [
+      27.0,
+      27.0,
+      27.0,
+      27.0
+    ]
+  },
+  {
+    "id": 5,
+    "correct_answer": 22,
+    "agent_answers": [
+      22.0,
+      22.0,
+      22.0,
+      22.0
+    ]
+  },
+  {
+    "id": 6,
+    "correct_answer": 137,
+    "agent_answers": [
+      137.0,
+      137.0,
+      137.0,
+      137.0
+    ]
+  },
+  {
+    "id": 7,
+    "correct_answer": 12,
+    "agent_answers": [
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ]
+  },
+  {
+    "id": 8,
+    "correct_answer": 28,
+    "agent_answers": [
+      28.0,
+      28.0,
+      28.0,
+      28.0
+    ]
+  },
+  {
+    "id": 9,
+    "correct_answer": 208,
+    "agent_answers": [
+      208.0,
+      208.0,
+      208.0,
+      208.0
+    ]
+  },
+  {
+    "id": 10,
+    "correct_answer": 23,
+    "agent_answers": [
+      23.0,
+      23.0,
+      23.0,
+      23.0
+    ]
+  }
+]
